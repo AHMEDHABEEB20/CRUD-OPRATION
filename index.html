@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/unnamed.webp" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>CRUD</title>
+</head>
+<body>
+
+    
+
+    <section>
+        <div class="container  rounded-3 p-4 my-4">
+            <h1 class="text-center crud mb-5">CURD SYSTEM</h1>
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control "     id="productName" placeholder="name@example.com">
+                <label for="productName">productName</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="number" class="form-control"        id="productPrice" placeholder="name@example.com">
+                <label for="productPrice">productPrice</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input list="list" type="text" class="form-control"   id="productCategory" placeholder="name@example.com">
+                <label for="productCategory">productCategory</label>
+                
+
+                <datalist id="list">
+                    <option value="Mobile"></option>
+                    <option value="Screens"></option>
+                    <option value="Laptops"></option>
+                </datalist>
+            </div>
+            <div class="form-floating">
+                <textarea class="form-control" placeholder="Leave a comment here"   id="productDescription" style="height: 100px"></textarea>
+                <label for="productDescription">productDescription</label>
+            </div>
+            <div>
+                <label for="productImage" class="form-label text-light">Select a product image</label>
+                <input class="form-control form-control-lg"     id="productImage" type="file">
+            </div>
+            <button  class="btn btn-primary mt-4" onclick="addProduct()" id="addBtn">Add Product</button>
+            <button  class="btn btn-warning d-none mt-4 " onclick="updateProducts()" id="updateBtn">Update Product</button>
+        </div>
+    </section>
+
+<input type="text" class="form-control m-auto w-50 rounded-3" id="searchInput" oninput="searchProduct()" placeholder="Search By Product Name....">
+    <div id="rowData" class="row py-5 text-center  g-4">
+
+        <!-- <div class="col-md-3 my-card">
+            <div class="product card-body">
+                <img src="images/61Y6ue-XHHL.jpg" alt="">
+                <h2 class="h4"> <span class="text-info">code : <span class="product-info"></span></span> </h2>
+                <p><span class="text-info">desc : <span class="product-info"></span></span></p>
+                <p><span class="text-info">price : <span class="product-info"></span></span></p>
+                <p><span class="text-info">category : <span class="product-info"></span></span></p>
+            </div>
+            <div class="card-footer text-center">
+                <button class="btn btn-outline-danger">Delete<i class="fa-solid fa-trash-can"></i></button>
+                <button class="btn btn-outline-warning ">Update<i class="fa-regular fa-pen-to-square"></i></button>
+            </div>
+        </div> -->
+
+    </div>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

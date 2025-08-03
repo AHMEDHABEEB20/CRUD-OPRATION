@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+}
+
+.product img{
+    height: 150px;
+    object-fit: contain;
+}
+
+body{
+    background-image: linear-gradient(to top, #031716 ,#274D60 );
+}
+
+.crud{
+    color: white;
+}
+
+#rowData{
+    color: white;
+}
+.product-info{
+    color: #fff;
+}
